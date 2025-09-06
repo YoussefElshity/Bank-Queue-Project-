@@ -1,0 +1,60 @@
+# Ignore simulation outputs
+*.vcd
+*.log
+*.out
+*.wlf
+*.lxt
+*.vvp
+*.fst
+*.vpd
+*.bin
+
+# Ignore Quartus/Vivado project files
+db/
+incremental_db/
+output_files/
+simulation/
+*.qsf
+*.qpf
+*.sdc
+*.sof
+*.jic
+*.pof
+*.asc
+*.rpt
+*.bit
+*.jou
+*.str
+*.dcp
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+*.xpr
+*.xise
+*.vhw
+*.html
+
+# Ignore ModelSim/other simulator files
+transcript
+work/
+vsim.wlf
+*.mti
+*.ini
+*.mpf
+*.wlf*
+*.ucdb
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore user/editor files
+*~
+*.swp
+*.swo
+*.bak
+*.tmp
+*.vscode/
+.idea/
